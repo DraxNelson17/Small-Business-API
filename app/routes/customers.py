@@ -89,7 +89,8 @@ def update_customer(customer_id):
     tags: [Customers]
     security: [{Bearer: []}]
     parameters:
-      - {in: path, name: body
+      - {in: path, name: customer_id, type: integer, required: true}
+      - in: body
         name: body
         schema:
           type: object
